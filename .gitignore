@@ -1,0 +1,36 @@
+# Maven build output
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Local H2 database & runtime data
+data/
+*.db
+*.mv.db
+*.trace.db
+*.log
+
+# Environment variables, API keys & local Spring config overrides
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secret*.properties
+application-secret*.yml
+secrets/
+*.pem
+*.key
+*.p12
+*.jks
+credentials*.json
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
